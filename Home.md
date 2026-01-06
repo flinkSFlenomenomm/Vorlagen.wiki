@@ -1,13 +1,18 @@
 # Wilkommen in meinem Wiki!
 * * *
 ## INDEX
-* [Inhaltsverzeichnis](#INDEX.md)
-* [Beschreibung](#DISCRIPTION.md)
+* [Inhaltsverzeichnis](#INDEX)
+* [Beschreibung](#DISCRIPTION)
 * [Markdown-Syntax](#MARKDOWNSYNTAX)
+* []()
+* []()
+* []()
+* []()
 * * *
 ## Beschreibung
 * * *
 ## MARKDOWNSYNTAX
+```
 # Das ist eine Überschrift der Klasse 1
 ## Das ist eine Überschrift der Klasse 2
 ### Das ist eine Überschrift der Klasse 3
@@ -23,7 +28,7 @@ Weitere Methode für eine Überschrift, Klasse 1
 ==============================================
 Weitere Methode für eine Überschrift, Klasse 2
 ----------------------------------------------
-
+```
 # Unsortierte Listen erstellst du folgendermaßen:
 
 * Rot
@@ -40,7 +45,7 @@ Weitere Methode für eine Überschrift, Klasse 2
 # Erstelle Horizontale Regeln
 
 Du kannst folgende Methoden nutzen:
-
+```
 * * *
 
 ***
@@ -48,7 +53,7 @@ Du kannst folgende Methoden nutzen:
 *****
 
 - - -
-
+```
 ---------------------------------------
 
 # Nutzung von Hyperlinks
@@ -57,14 +62,18 @@ Das ist [ein Beispiel](https://example.com/ "Titel") für eingeschlossene Links.
 
 [Dieser Link](https://example.net/) hat kein Title Atribut.
 
+---------------------------------------
+
 # Referenzen
 
-Weitere [Syntax Details](https://daringfireball.net/projects/markdown/syntax "Hovering message") findest du hier.
+Weitere [Syntax Details](https://github.com/flinkSFlenomenom/projects/markdown/syntax "Hovering message") findest du hier.
 
 1. 
 2.
  
-[Datei](file:///)
+- - -
+
+[Datei](url)
 [Text](url)
 ![Bild](*.png)
 
