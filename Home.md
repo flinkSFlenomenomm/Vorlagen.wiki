@@ -1,22 +1,24 @@
 # Wilkommen im "FLiNNiOS Wiki"! #
 * * *
-#INDEX
+# INDEX
 
 # Inhaltsverzeichnis #
- * [INDEX](##INDEX) #
-* [Inhaltsverzeichnis](##INDEX)
-* [Projektbeschreibung](##DISCRIPTION.)
+ * [INDEX](#INDEX) 
+---
+* [Inhaltsverzeichnis](#INDEX)
+* [Projektbeschreibung](##DISCRIPTION)
 * [Markdown-Syntax](##MARKDOWNSYNTAX)
-* []()
-* []()
-* []()
-* []()
+* [Lizenzbedingungen](##LICENSE)
+* [Changelog-historie](##CHANGELOG)
+* [Hilfe & Unterstützung](##CONTRIBUTING)
+* [Über das Projekt](##ABOUT)
 * * *
-##INDEX
-## DISCRIPTION
-Beschreibung
+[Projektbeschreibunng](##DISCRIPTION)
+<!-- DISCRIPTION START -->
+**Beschreibung**
 * * *
 ## MARKDOWNSYNTAX
+<!-- MARKDOWNSYNTAX START -->
 ```
 # Das ist eine Überschrift der Klasse 1
 ## Das ist eine Überschrift der Klasse 2
@@ -34,20 +36,20 @@ Weitere Methode für eine Überschrift, Klasse 1
 Weitere Methode für eine Überschrift, Klasse 2
 ----------------------------------------------
 ```
-# Unsortierte Listen erstellst du folgendermaßen:
+### Unsortierte Listen erstellst du folgendermaßen: ###
 
 * Rot
 * Grün
 * Blau
 
-# Sortierte Listen erstellst du folgendermaßen:
+### Sortierte Listen erstellst du folgendermaßen: ###
 
 1. Mehl
 2. Zucker
 3. Milch
 
 
-# Erstelle Horizontale Regeln
+### Erstelle Horizontale Regeln ###
 
 Du kannst folgende Methoden nutzen:
 ```
@@ -61,7 +63,7 @@ Du kannst folgende Methoden nutzen:
 ```
 ---------------------------------------
 
-# Nutzung von Hyperlinks
+### Nutzung von Hyperlinks ###
 
 Das ist [ein Beispiel](https://example.com/ "Titel") für eingeschlossene Links.
 [FLiNNiOS](https://github.com/flinkSFlenomenomm#:~:text=flhttps%3A//flinksflenomenomm.github.io/)
@@ -69,7 +71,7 @@ Das ist [ein Beispiel](https://example.com/ "Titel") für eingeschlossene Links.
 
 ---------------------------------------
 
-# Referenzen
+## Referenzen ##
 
 Weitere [Syntax Details](https://github.com/flinkSFlenomenom/projects/markdown/syntax "Hovering message") findest du hier.
 
@@ -86,3 +88,12 @@ Weitere [Syntax Details](https://github.com/flinkSFlenomenom/projects/markdown/s
 #### Bildverweise
 [!Bild](*.png)
 ![Bild](image)
+<!-- MARKDOWNSYNTAX END -->
+
+## [Lizenzbedingungen](##LICENSE) ##
+
+## [Changelog-Historie](##CHANGELOG) ## 
+
+## [Hilfe & Unterstützung](##CONTRIBUTING) ##
+
+## [Über das Projekt](##ABOUT) ##
