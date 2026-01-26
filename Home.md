@@ -1,15 +1,20 @@
-# Wilkommen in meinem Wiki!
+# Wilkommen im "FLiNNiOS Wiki"! #
 * * *
-## INDEX
-* [Inhaltsverzeichnis](#INDEX)
-* [Beschreibung](#DISCRIPTION)
-* [Markdown-Syntax](#MARKDOWNSYNTAX)
+#INDEX
+
+# Inhaltsverzeichnis #
+ * [INDEX](##INDEX) #
+* [Inhaltsverzeichnis](##INDEX)
+* [Projektbeschreibung](##DISCRIPTION.)
+* [Markdown-Syntax](##MARKDOWNSYNTAX)
 * []()
 * []()
 * []()
 * []()
 * * *
-## Beschreibung
+##INDEX
+## DISCRIPTION
+Beschreibung
 * * *
 ## MARKDOWNSYNTAX
 ```
@@ -59,8 +64,8 @@ Du kannst folgende Methoden nutzen:
 # Nutzung von Hyperlinks
 
 Das ist [ein Beispiel](https://example.com/ "Titel") für eingeschlossene Links.
-
-[Dieser Link](https://example.net/) hat kein Title Atribut.
+[FLiNNiOS](https://github.com/flinkSFlenomenomm#:~:text=flhttps%3A//flinksflenomenomm.github.io/)
+[Dieser Link](https://github.com/flinkSFlenomenomm#:~:text=flhttps%3A//flinksflenomenomm.github.io/) hat kein Title Atribut.
 
 ---------------------------------------
 
@@ -72,8 +77,12 @@ Weitere [Syntax Details](https://github.com/flinkSFlenomenom/projects/markdown/s
 2.
  
 - - -
+#### Dateiverweis
+[Datei](file:///)
+#### Webseitenverweis
+[URL](https:///)
 
-[Datei](url)
 [Text](url)
-![Bild](*.png)
-
+#### Bildverweise
+[!Bild](*.png)
+![Bild](image)
