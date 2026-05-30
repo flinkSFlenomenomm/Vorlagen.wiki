@@ -1,11 +1,9 @@
-# Wilkommen im "FLiNNiOS Wiki"! #
+# Wilkommen auf der Startseite Meines  Wiki! #
 * * *
-# INDEX
-
-# Inhaltsverzeichnis #
- * [INDEX](#INDEX) 
+## INDEX - Inhaltsverzeichnis 
+ [START](#Home) | [INDEX](##INDEX) | ... 
 ---
-* [Inhaltsverzeichnis](#INDEX)
+* [Inhaltsverzeichnis](##INDEX)
 * [Projektbeschreibung](##DISCRIPTION)
 * [Markdown-Syntax](##MARKDOWNSYNTAX)
 * [Lizenzbedingungen](##LICENSE)
@@ -16,9 +14,10 @@
 [Projektbeschreibunng](##DISCRIPTION)
 <!-- DISCRIPTION START -->
 **Beschreibung**
-* * *
-## MARKDOWNSYNTAX
+<!-- DISCRIPTION END -->* * *
 <!-- MARKDOWNSYNTAX START -->
+## MARKDOWNSYNTAX
+
 ```
 # Das ist eine Überschrift der Klasse 1
 ## Das ist eine Überschrift der Klasse 2
@@ -89,11 +88,22 @@ Weitere [Syntax Details](https://github.com/flinkSFlenomenom/projects/markdown/s
 [!Bild](*.png)
 ![Bild](image)
 <!-- MARKDOWNSYNTAX END -->
+***
 
+<!-- LICENSE START -->
 ## [Lizenzbedingungen](##LICENSE) ##
-
+<!-- LICENSE END -->
+***
+<!-- CHANGELOG START -->
 ## [Changelog-Historie](##CHANGELOG) ## 
-
+<!-- CHANGELOG END -->
+***
+<!--  START -->
 ## [Hilfe & Unterstützung](##CONTRIBUTING) ##
-
+<!-- CONTRIBUTING END -->
+***
+<!-- ABOUT START -->
 ## [Über das Projekt](##ABOUT) ##
+<!-- ABOUT END -->
+
+***
